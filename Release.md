@@ -6,5 +6,6 @@
     * /bower.json
     * /package.json
     * /README.md
-3. Merge into `master` branch.
+3. Merge `release` into `master` branch.
 4. Tag commit to `master` with the version number using the release page on github.
+5. Delete `release`.
