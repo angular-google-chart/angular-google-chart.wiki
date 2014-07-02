@@ -2,7 +2,7 @@
 
 1. Create `release` Branch from `gh-pages` Branch.
 2. Increment version numbers in the following files:
-    * /angular-google-chart.js
+    * /ng-google-chart.js
     * /bower.json
     * /package.json
     * /README.md
